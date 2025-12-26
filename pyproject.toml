@@ -1,0 +1,21 @@
+[project]
+name = "photo-env"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9.21"
+dependencies = [
+    "alp4lib>=1.0.3",
+    "matplotlib>=3.9.4",
+    "nidaqmx>=1.2.0",
+    "numpy>=2.0.2",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.3",
+    "pythonnet>=3.0.5",
+    "scikit-learn>=1.6.1",
+    "scipy>=1.13.1",
+    "seaborn>=0.13.2",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "tqdm>=4.67.1",
+]
